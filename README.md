@@ -3,6 +3,7 @@
 A local website make for (Maybe i deploy this later IDK), anyway this website help the user manager different house, each house has it own resident/rent, the report use the time on your computer to determine the month report feel free to leave comment on what i did wrong or what horrendous thing i did.
 
 P/s: this was make with the help of co-pilot 
+
 P/s p/s: the button to change the theme between dark and light give the user a flash i change it later maybe...
 
 *TODO
